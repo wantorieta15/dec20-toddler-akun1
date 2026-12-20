@@ -1,4 +1,8 @@
-"""The broccoli is still awake: a toddler stalls on vegetables."""
+"""The broccoli is still awake: a toddler stalls on vegetables.
+
+Revision note: tree eyes keep the vegetable alive and watching, so
+waiting is framed as politeness, not refusal.
+"""
 
 import os
 
